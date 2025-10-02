@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "33048854119",
+    "project_id": "oblivionledger-a1b84",
+    "storage_bucket": "oblivionledger-a1b84.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:33048854119:android:a502e2ee8a71d8b7f8dec2",
+        "android_client_info": {
+          "package_name": "com.oblivionledger"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0EJBSyNZDSGKrCxy7D8a3Uh5cPSHxVh8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
